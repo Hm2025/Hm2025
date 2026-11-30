@@ -1,16 +1,14 @@
-## Hi there 👋
+# Aruna Isah
+Junior SOC / Cybersecurity Analyst | Abuja, Nigeria
 
-<!--
-**Hm2025/Hm2025** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I find and explain security weaknesses before attackers do.
 
-Here are some ideas to get you started:
+## Security projects
+- Hospital portal pentest: SQL injection into IDOR, with risk-rated report
+- OSINT footprinting lab: Maltego, theHarvester, DNSRecon
+- Password cracking lab: John the Ripper
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Currently building
+- SOC home lab with Wazuh (SIEM, detection and triage write-ups)
+
+Contact: arunaisah.dev@gmail.com | linkedin.com/in/arunaisah
